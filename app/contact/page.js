@@ -1,6 +1,7 @@
 "use client";
 import { useState } from "react";
 import { supabase } from "../../lib/supabaseClient";
+import Link from "next/link";
 
 export default function Contact() {
   const [name, setName] = useState("");

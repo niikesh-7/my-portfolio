@@ -1,4 +1,5 @@
 import { supabase } from "../../lib/supabaseClient";
+import Link from "next/link";
 
 export default async function BlogList() {
   const { data: posts } = await supabase
