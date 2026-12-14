@@ -22,9 +22,9 @@ export default async function BlogPost({ params }) {
         fontFamily: "sans-serif",
       }}
     >
-      <a href="/blog" style={{ color: "#777", textDecoration: "none" }}>
+      <Link href="/blog" style={{ color: "#777", textDecoration: "none" }}>
         &larr; Back to blogs
-      </a>
+      </Link>
       <h1 style={{ fontSize: "32px", margin: "20px 0 5px" }}>{post.title}</h1>
       <p style={{ color: "#777", marginBottom: "30px" }}>
         by {post.author_email} ·{" "}

@@ -17,7 +17,7 @@ export default async function BlogList() {
     >
       <h1 style={{ fontSize: "32px", marginBottom: "30px" }}>Blogs</h1>
 
-      <a
+      <Link
         href="/blog/write"
         style={{
           display: "inline-block",
@@ -30,7 +30,7 @@ export default async function BlogList() {
         }}
       >
         + Write a Blog
-      </a>
+      </Link>
 
       {posts && posts.length > 0 ? (
         posts.map((post) => (

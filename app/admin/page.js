@@ -24,7 +24,10 @@ export default function AdminDashboard() {
   }
 
   useEffect(() => {
-    loadFiles();
+    const timer = setTimeout(() => {
+      loadFiles();
+    }, 0);
+    return () => clearTimeout(timer);
   }, []);
 
   async function handleUpload(e) {

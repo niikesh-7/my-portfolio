@@ -1,3 +1,4 @@
+import Link from "next/link";
 import ScrollReveal from "../components/ScrollReveal";
 
 const projects = [
@@ -67,24 +68,24 @@ export default function Home() {
             GIS-based flood risk mapping.
           </p>
           <div className="flex flex-wrap gap-4 fade-in-delay-2">
-            <a
+            <Link
               href="/projects"
               className="px-6 py-3 bg-black text-white rounded-full font-medium hover:bg-gray-800 transition"
             >
               View Projects
-            </a>
-            <a
+            </Link>
+            <Link
               href="/resume"
               className="px-6 py-3 border border-gray-300 rounded-full font-medium hover:border-black transition"
             >
               Download CV
-            </a>
-            <a
+            </Link>
+            <Link
               href="/contact"
               className="px-6 py-3 border border-gray-300 rounded-full font-medium hover:border-black transition"
             >
               Contact Me
-            </a>
+            </Link>
           </div>
         </div>
       </section>
@@ -101,12 +102,12 @@ export default function Home() {
             problems. I like building projects that let me apply engineering
             standards and analysis tools to realistic scenarios.
           </p>
-          <a
+          <Link
             href="/about"
             className="text-black font-medium underline underline-offset-4 hover:text-gray-600"
           >
             View About →
-          </a>
+          </Link>
         </section>
       </ScrollReveal>
 
@@ -157,12 +158,12 @@ export default function Home() {
               </ScrollReveal>
             ))}
           </div>
-          <a
+          <Link
             href="/projects"
             className="inline-block mt-8 text-black font-medium underline underline-offset-4 hover:text-gray-600"
           >
             View All Projects →
-          </a>
+          </Link>
         </section>
       </ScrollReveal>
 

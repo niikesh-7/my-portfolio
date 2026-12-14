@@ -39,9 +39,9 @@ export default function Contact() {
         <h1 style={{ fontSize: "28px" }}>
           Thanks! Your message has been sent. ✅
         </h1>
-        <a href="/" style={{ color: "#777" }}>
+        <Link href="/" style={{ color: "#777" }}>
           &larr; Back to home
-        </a>
+        </Link>
       </main>
     );
   }
